@@ -19,3 +19,16 @@
 - 5º Passo: Adicionar meus Arquivos ao Repositório Local
     - git add nome_do_arquivo (um arquivo por vez)
     - git add . (adicionar todos os arquivos de uma única vez)
+
+- 6º Passo: Git Commit - Criar o Versionamento Local
+    - git commit -m "Sua Mensagem"
+
+- 7º Passo: Sincronizar o Repositório Local com o GitHub
+    - git push -u origin main (envia todos os commits do ramo "main" do repositório local para o repositório remoto chamado "origin")
+
+- 8º Passo: - Clonar um Repositório da Nuvem (continuar os trabalhos em outro computador)
+    - *Baixar e Configurar Git no computador novo (user.name e user.email)*
+    - git clone link_do_repositorio_github
+
+- 9º Passo: Atualizar um repositório Local
+    - git pull origin main
