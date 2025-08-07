@@ -30,5 +30,11 @@
     - *Baixar e Configurar Git no computador novo (user.name e user.email)*
     - git clone link_do_repositorio_github
 
-- 9º Passo: Atualizar um repositório Local
+- 9º Passo: Atualizar um repositório Local (pegar as alterações feitas no repositório no outro computador)
     - git pull origin main
+
+*Com tudo feito (depois do primeiro commit), sempre adicionar as arquivos, commitar e sincronizar:*
+
+git add .
+git commit -m "Mensagem"
+git push 
